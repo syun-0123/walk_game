@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>モンスター育成ゲーム</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game">
+    <h1>モンスター育成ゲーム</h1>
+
+    <section class="panel">
+      <h2>たまごを選ぼう</h2>
+      <div class="choices">
+        <button onclick="chooseMonster('草')">🌱 草タイプ</button>
+        <button onclick="chooseMonster('水')">💧 水タイプ</button>
+        <button onclick="chooseMonster('火')">🔥 火タイプ</button>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2 id="monsterName">たまご</h2>
+      <div id="monster" class="monster">🥚</div>
+
+      <p id="status">モンスターを選んでね！</p>
+
+      <div class="status">
+        <p>歩数：<span id="steps">0</span></p>
+        <p>レベル：<span id="level">0</span></p>
+        <p>進化段階：<span id="evolution">たまご</span></p>
+      </div>
+
+      <div class="progress">
+        <div id="bar"></div>
+      </div>
+      <p id="progressText">誕生まで 50 歩</p>
+    </section>
+
+    <section class="panel">
+      <h2>育成する</h2>
+      <button class="main-button" onclick="tapStep()">
+        👆 1歩進める
+      </button>
+      <button class="main-button" onclick="startMotion()">
+        🚶 実際に歩いて育てる
+      </button>
+      <p id="sensorStatus">歩数センサー：未接続</p>
+      <button class="reset" onclick="resetGame()">最初からやり直す</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
